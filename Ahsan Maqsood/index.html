@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Ahsan Maqsood</title>
+    <meta name="description" content="Ahsan's portfolio.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+
+    <!-- SEO: Open Graph -->
+    <meta property="og:title" content="Ahsan Maqsood — Portfolio">
+    <meta property="og:description"
+        content="A unique, interactive, and premium portfolio with 3D skills, case studies, resume generator, and more.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com">
+    <meta property="og:image" content="https://picsum.photos/1200/630">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Ahsan Maqsood",
+		"url": "https://example.com",
+		"sameAs": ["https://github.com/Ahsanmian765", "https://www.linkedin.com/in/ahsan-maqsood-537239329"],
+		"jobTitle": "Full Stack Developer",
+		"worksFor": { "@type": "Organization", "name": "Independent" }
+	}
+	</script>
+</head>
+
+<body>
+    <a href="#hero" class="skip-link">Skip to content</a>
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader">
+            <span></span><span></span><span></span>
+            <p>Launching experience…</p>
+        </div>
+    </div>
+
+    <!-- Theme Toggle -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+        <span class="sun">☀️</span>
+        <span class="moon">🌙</span>
+    </button>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#hero" class="logo" aria-label="Home"><span>Ahsan</span>Maqsood</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="hamburger" class="hamburger" aria-label="Open navigation"
+                aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="hero" class="hero section" data-parallax role="main">
+        <div class="container hero-inner">
+            <div class="hero-copy">
+                <h1 class="split" style="font-size: 20px;">Hello, I’m &nbsp;&nbsp;<b style="font-size: 24px;">Ahsan
+                        Maqsood</b></h1>
+                <h1 class="split" style="font-size: 30px;">Full Stack Developer | Software Engineer | Creative Builder
+                </h1>
+                <p class="lead">I design and develop powerful, scalable, and secure digital solutions — from sleek
+                    front-end interfaces to robust back-end systems. My goal: turning complex ideas into simple,
+                    functional, and beautiful applications</p>
+                <div class="cta-group">
+                    <a href="#portfolio" class="btn primary">View Work</a>
+                    <a href="https://wa.me/923077812323?text=Hi%20I%20want%20to%20hire%20you" class="btn">Hire Me</a>
+                </div>
+                <div class="hero-meta">
+                    <div class="stat"><span id="yearsExp">2+</span><small>Years Experience</small></div>
+                    <div class="stat"><span id="projectsCount">50+</span><small>Projects</small></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="card one">⚡ Performance</div>
+                    <div class="card two">🔒 Security</div>
+                    <div class="card three">🧩 DX</div>
+                </div>
+                <div class="orbit">
+                    <div class="planet"><img src="img/a2.jpeg" alt="ahsan"></div>
+                    <div class="satellite"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="container two-col">
+            <div class="about-media" data-parallax data-speed="0.2">
+                <img src="img/a1.jpeg" alt="Portrait" loading="lazy">
+            </div>
+            <div class="about-copy">
+                <h2>About Me</h2>
+                <p>I’m a passionate Full Stack Developer with 2+ years of experience building web applications that
+                    blend clean design with solid engineering. My journey started with front-end design, but over time I
+                    mastered back-end technologies and databases, enabling me to deliver end-to-end solutions</p>
+                <ul class="about-highlights">
+                    <li>End‑to‑end ownership from discovery to delivery</li>
+                    <li>Performance budgets and Core Web Vitals obsessed</li>
+                    <li>Accessibility as a first‑class feature</li>
+                </ul>
+                <div class="about-badges">
+                    <span>React</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Tailwind</span><span>Bootstrap</span><span>Node.js</span><span>PHP</span><span>ASP.NET</span><span>MySQL</span><span>MongoDB</span><span>SQL
+                        Server</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section alt" role="region" aria-labelledby="exp-heading">
+        <div class="container">
+            <h2 id="exp-heading">Experience</h2>
+            <div class="exp-grid">
+                <article class="exp-card">
+                    <button class="toggle" aria-label="Expand">+</button>
+                    <div class="exp-head">
+                        <div class="exp-logo">AC</div>
+                        <div>
+                            <strong>Software Engineer</strong>
+                            <div class="exp-meta">Experts infotech· Full-time</div>
+                            <div class="exp-time">2023 — Present</div>
+                        </div>
+                    </div>
+                    <div class="exp-tags"><span>asp.net</span> <span>C#</span><span>React</span><span>JavaScript</span><span>Design
+                            System</span></div>
+                    <div class="exp-body">Built and deployed 10+ responsive web applications, improving load speed by 30%
+                        through optimized React and PHP code.
+                        Developed REST APIs with ASP.NET and C#, integrating third-party services to automate
+                        workflows and cut manual tasks by 40%.
+                        Customized and optimized 15+ WordPress websites, boosting organic traffic by 25%
+                        through SEO and performance tuning.
+                        Collaborated with cross-functional teams to deliver projects on time, reducing
+                        development cycle delays by 20%.</div>
+                </article>
+                <article class="exp-card">
+                    <button class="toggle" aria-label="Expand">+</button>
+                    <div class="exp-head">
+                        <div class="exp-logo">FS</div>
+                        <div>
+                            <strong>Web Developer Intern</strong>
+                            <div class="exp-meta">Megasoft Software House</div>
+                            <div class="exp-time">2021 — 2022</div>
+                        </div>
+                    </div>
+                    <div class="exp-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div>
+                    <div class="exp-body">Developed and maintained 5+ websites, improving user engagement by 20% through
+                        responsive design and interactive features.
+                        Implemented SEO best practices to enhance online visibility and drive organic traffic.
+                        Collaborated with cross-functional teams to deliver projects on time, reducing
+                        development cycle delays by 20%.</div>
+                </article>
+                <article class="exp-card">
+                    <button class="toggle" aria-label="Expand">+</button>
+                    <div class="exp-head">
+                        <div class="exp-logo">ED</div>
+                        <div>
+                            <strong>Professional Experience</strong>
+                            <div class="exp-meta">Self-Employed</div>
+                            <div class="exp-time">2022 — 2023</div>
+                        </div>
+                    </div>
+                    <div class="exp-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div>
+                    <div class="exp-body">Developed and maintained 5+ websites, improving user engagement by 20% through
+                        responsive design and interactive features.
+                        Implemented SEO best practices to enhance online visibility and drive organic traffic.
+                        Collaborated with cross-functional teams to deliver projects on time, reducing
+                        development cycle delays by 20%.</div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section alt" role="region" aria-labelledby="services-heading">
+        <div class="container">
+            <h2 id="services-heading">Services</h2>
+            <div class="grid services-grid">
+                <div class="service-card">
+                    <h3>💻 Custom Web Development</h3>
+                    <p>Fully responsive, SEO-friendly, and future-proof websites.</p>
+                </div>
+                <div class="service-card">
+                    <h3>⚙️ Full Stack Applications</h3>
+                    <p>From database design to APIs to front-end dashboards.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🎨 UI/UX Engineering</h3>
+                    <p>Designing smooth user experiences with modern design systems.</p>
+                </div>
+                <div class="service-card">
+                    <h3>📊 Business Solutions</h3>
+                    <p>eCommerce, management systems, CMS, and digital integrations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="section" role="region" aria-labelledby="portfolio-heading">
+        <div class="container">
+            <h2 id="portfolio-heading">Selected Work</h2>
+            <div class="filters" role="tablist" aria-label="Portfolio filters">
+                <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+                <button class="filter-btn" data-filter="3d" role="tab" aria-selected="false">3D</button>
+                <button class="filter-btn" data-filter="app" role="tab" aria-selected="false">App</button>
+            </div>
+            <div class="masonry">
+                <figure class="masonry-item" data-cat="web"><img src="img/8.png" alt="Project"
+                        loading="lazy">
+                    <figcaption>Realtime Dashboard</figcaption>
+                </figure>
+                <figure class="masonry-item tall" data-cat="3d"><img src="img/7.png" alt="Project"
+                        loading="lazy">
+                    <figcaption>Websites</figcaption>
+                </figure>
+                <figure class="masonry-item wide" data-cat="app"><img src="img/5.png"
+                        alt="Project" loading="lazy">
+                    <figcaption>Web App</figcaption>
+                </figure>
+                <figure class="masonry-item" data-cat="web"><img src="img/6.png" alt="Project"
+                        loading="lazy">
+                    <figcaption>Healthcare Portal</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open Source -->
+    <section id="opensource" class="section alt" role="region" aria-labelledby="oss-heading">
+        <div class="container">
+            <h2 id="oss-heading">Open Source</h2>
+            <p class="lead">Recent GitHub projects and contributions.</p>
+            <div id="repoGrid" class="repo-grid" aria-live="polite"><div class="repo-card"><strong>Ahsanmian765</strong><span class="muted">Config files for my GitHub profile.</span><div class="repo-meta"><span> 0</span><span> N/A</span><span> 2025-01-27</span></div></div><div class="repo-card"><strong>New-folder</strong><span class="muted">HTML project</span><div class="repo-meta"><span> 0</span><span> HTML</span><span> 2025-01-27</span></div></div><div class="repo-card"><strong>new-protfolio</strong><span class="muted">Portfolio project</span><div class="repo-meta"><span> 0</span><span> HTML</span><span> 2025-01-27</span></div></div><div class="repo-card"><strong>protfolio</strong><span class="muted">Portfolio website</span><div class="repo-meta"><span> 0</span><span> HTML</span><span> 2025-01-27</span></div></div><div class="repo-card"><strong>calculator-js</strong><span class="muted">JavaScript calculator</span><div class="repo-meta"><span> 0</span><span> JavaScript</span><span> 2025-01-27</span></div></div><div class="repo-card"><strong>Techspace</strong><span class="muted">CSS project</span><div class="repo-meta"><span> 0</span><span> CSS</span><span> 2025-01-27</span></div></div></div>
+        </div>
+    </section>
+
+    <!-- Blog / Notes -->
+    <section id="notes" class="section" role="region" aria-labelledby="notes-heading">
+        <div class="container">
+            <h2 id="notes-heading">Notes</h2>
+            <div class="notes-grid">
+                <article class="note">
+                    <h3>Improving Web Vitals in Real Apps</h3>
+                    <p>Field-tested techniques to lift LCP, INP, CLS on modern stacks.</p>
+                    <a href="#" class="btn">Read</a>
+                </article>
+                <article class="note">
+                    <h3>Design Systems for Speed</h3>
+                    <p>How tokens and accessibility accelerate delivery across teams.</p>
+                    <a href="#" class="btn">Read</a>
+                </article>
+                <article class="note">
+                    <h3>Motion as a Narrative Tool</h3>
+                    <p>Crafting meaningful micro-interactions without the noise.</p>
+                    <a href="#" class="btn">Read</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability / Book a Call -->
+    <section id="availability" class="section alt" role="region" aria-labelledby="avail-heading">
+        <div class="container two-col collapse">
+            <div>
+                <h2 id="avail-heading">Availability</h2>
+                <p>I keep a few slots open each week for discovery calls and consulting.</p>
+                <button id="downloadICS" class="btn primary">Add Discovery Call to Calendar (.ics)</button>
+                <small>Creates a 30‑minute event next week. You can reschedule after adding.</small>
+            </div>
+            <div class="newsletter">
+                <h3>Newsletter</h3>
+                <p>Occasional notes on engineering, design systems, and performance.</p>
+                <form id="newsletterForm">
+                    <input type="email" id="nlEmail" placeholder="you@email.com" required>
+                    <button class="btn">Subscribe</button>
+                    <small id="nlStatus" role="status" aria-live="polite"></small>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section alt" role="region" aria-labelledby="testimonials-heading">
+        <div class="container">
+            <h2 id="testimonials-heading">Testimonials</h2>
+            <div class="carousel" aria-live="polite">
+                <div class="carousel-track">
+                    <blockquote class="tcard">“Ship fast, ship right — a rare combo.” <span>— CTO, Startup A</span>
+                    </blockquote>
+                    <blockquote class="tcard">“Turned our mess into a design system.” <span>— VP Eng, Fintech B</span>
+                    </blockquote>
+                    <blockquote class="tcard">“Animations that tell a story.” <span>— PM, HealthTech C</span>
+                    </blockquote>
+                </div>
+                <button class="carousel-nav prev" aria-label="Previous">‹</button>
+                <button class="carousel-nav next" aria-label="Next">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Timeline -->
+    <section id="timeline" class="section" role="region" aria-labelledby="timeline-heading">
+        <div class="container">
+            <h2 id="timeline-heading">Journey</h2>
+            <div class="timeline">
+                <button class="milestone active" data-title="Started" data-content="Began coding adventures"
+                    data-media="img/1.jpg">2021</button>
+                <button class="milestone" data-title="First Product" data-content="Launched first SaaS"
+                    data-media="img/2.jpg">2022</button>
+                <button class="milestone" data-title="Scale Up" data-content="Led team to 1M users"
+                    data-media="img/3.jpg">2023</button>
+                <button class="milestone" data-title="Today" data-content="Consulting & building"
+                    data-media="img/4.jpg">Now</button>
+            </div>
+            <div class="timeline-detail" aria-live="polite">
+                <h3 id="timelineTitle">Started</h3>
+                <p id="timelineContent">Began coding adventures</p>
+                <img id="timelineMedia" src="img/1.jpg" alt="Milestone media" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills: Radar + 3D Sphere -->
+    <section id="skills" class="section alt" role="region" aria-labelledby="skills-heading">
+        <div class="container two-col collapse">
+            <div class="skills-chart">
+                <h2 id="skills-heading">Skill Map</h2>
+                <canvas id="radarChart" aria-label="Skill Radar" role="img"></canvas>
+            </div>
+            <div class="skills-sphere">
+                <h2>Tool Constellation</h2>
+                <div class="sphere" aria-hidden="true">
+                    <span>TS</span><span>React</span><span>Node</span><span>GSAP</span><span>CSS</span><span>HTML</span><span>Vite</span><span>Next</span><span>GraphQL</span><span>Jest</span><span>Docker</span><span>AWS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section id="case-studies" class="section" role="region" aria-labelledby="case-heading">
+        <div class="container">
+            <h2 id="case-heading">Case Studies</h2>
+            <article class="case split">
+                <div class="panel problem">
+                    <h3>Problem</h3>
+                    <p>Checkout abandonment at 78% with sluggish mobile performance.</p>
+                </div>
+                <div class="panel process">
+                    <h3>Process</h3>
+                    <p>Introduced server components, code‑splitting and motion to guide attention.</p>
+                </div>
+                <div class="panel solution">
+                    <h3>Solution</h3>
+                    <p>Reduced TTI by 54%, increased conversion by 19% with progressive disclosure.</p>
+                </div>
+            </article>
+            <article class="case split alt">
+                <div class="panel problem">
+                    <h3>Problem</h3>
+                    <p>Fragmented UI across 5 teams, slow delivery.</p>
+                </div>
+                <div class="panel process">
+                    <h3>Process</h3>
+                    <p>Tokens, theming, and accessible components library with CI visual diffs.</p>
+                </div>
+                <div class="panel solution">
+                    <h3>Solution</h3>
+                    <p>Unified design language, 3x faster feature shipping, fewer regressions.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Achievements / Fun Facts -->
+    <section id="achievements" class="section alt" role="region" aria-labelledby="impact-heading">
+        <div class="container">
+            <h2 id="impact-heading">Impact</h2>
+            <div class="stats">
+                <div class="counter" data-target="50">0</div>
+                <div class="label">Projects</div>
+                <div class="counter" data-target="10">0</div>
+                <div class="label">Countries</div>
+                <div class="counter" data-target="8">0</div>
+                <div class="label">Certifications</div>
+            </div>
+            <div class="certs">
+                <div class="cert-track">
+                    <div class="cert">AWS SA</div>
+                    <div class="cert">GCP ACE</div>
+                    <div class="cert">CKAD</div>
+                    <div class="cert">Scrum PSM</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Resume Builder -->
+    <section id="resume" class="section" role="region" aria-labelledby="resume-heading">
+        <div class="container">
+            <h2 id="resume-heading">Interactive Resume</h2>
+            <p>Generate a tailored resume PDF from live data on this page.</p>
+            <div class="resume-controls">
+                <label>
+                    <input type="checkbox" id="includeCaseStudies" checked>
+                    Include case studies
+                </label>
+                <label>
+                    <input type="checkbox" id="includeTestimonials" checked>
+                    Include testimonials
+                </label>
+                <a href="1 cv.pdf" class="btn primary" download>Download My CV</a>
+                <button id="toggleCV" class="btn" aria-expanded="false">Preview CV</button>
+            </div>
+            <div id="cvViewer" class="cv-viewer" hidden>
+                <iframe src="1 cv.pdf" title="CV Preview" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client/Visitor Wall -->
+    <section id="wall" class="section alt" role="region" aria-labelledby="wall-heading">
+        <div class="container">
+            <h2 id="wall-heading">Visitor Wall</h2>
+            <form id="wallForm" class="wall-form" autocomplete="on">
+                <input type="text" id="wallName" placeholder="Your name" required>
+                <input type="text" id="wallRole" placeholder="Company/Role (optional)">
+                <textarea id="wallMessage" placeholder="Leave a short message" required></textarea>
+                <button type="submit" class="btn">Post</button>
+            </form>
+            <ul id="wallList" class="wall-list" aria-live="polite"></ul>
+        </div>
+    </section>
+
+    <!-- Personal Touch -->
+    <section id="personal" class="section" role="region" aria-labelledby="personal-heading">
+        <div class="container two-col collapse">
+            <div>
+                <h2 id="personal-heading">Daily Inspiration</h2>
+                <blockquote id="quote">Fetching quote…</blockquote>
+            </div>
+            <div>
+                <h2>My Setup</h2>
+                <div class="setup-grid">
+                    <div class="setup-item">💻 Custom PC</div>
+                    <div class="setup-item">🖥️ 34" Ultrawide</div>
+                    <div class="setup-item">⌨️ Mechanical Keyboard</div>
+                    <div class="setup-item">🖱️ MX Master</div>
+                    <div class="setup-item">🎧 ANC Headphones</div>
+                    <div class="setup-item">🪄 Notion, Figma, VS Code</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section alt" role="region" aria-labelledby="contact-heading">
+        <div class="container two-col">
+            <div>
+                <h2 id="contact-heading">Contact Me</h2>
+                <p>Let’s build something great. I usually respond within 24 hours.</p>
+                <form id="contactForm" class="contact-form">
+                    <input type="text" id="cName" name="name" placeholder="Your Name" required>
+                    <input type="email" id="cEmail" name="email" placeholder="Email" required>
+                    <textarea id="cMessage" name="message" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn primary">Send</button>
+                    <small id="contactStatus" role="status" aria-live="polite"></small>
+                </form>
+            </div>
+            <div class="contact-aside">
+                <h3>Elsewhere</h3>
+                <ul class="links">
+                    <li><a href="https://github.com/Ahsanmian765" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/ahsan-maqsood-537239329" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="mailto:ahsankaemail28@gmail.com">Email</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© 2025 Ahsan Maqsood. All rights reserved.</p>
+            <div class="footer-nav">
+                <a href="#hero">Top</a>
+                <a href="#privacy" id="showPrivacy">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Privacy Modal -->
+    <dialog id="privacyDialog">
+        <article>
+            <h3>Privacy</h3>
+            <p>This site uses local storage for preferences and the visitor wall. No tracking.
+            </p>
+            <button id="closePrivacy" class="btn">Close</button>
+        </article>
+    </dialog>
+
+    <!-- External Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+
+    <!-- App Script -->
+    <script src="js/app.js" defer></script>
+</body>
+
+</html>
